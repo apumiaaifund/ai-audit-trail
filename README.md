@@ -1,3 +1,5 @@
+[![M8ven Score](https://m8ven.ai/badge/mcp/apumiaaifund/ai-audit-trail)](https://m8ven.ai/mcp/apumiaaifund/ai-audit-trail?s=readme)
+
 [![CI Verification](https://github.com/apumiaaifund/ai-audit-trail-demo/actions/workflows/ci.yml/badge.svg)](https://github.com/apumiaaifund/ai-audit-trail-demo/actions/workflows/ci.yml)
 
 <p align="center"><img src="assets/logo.svg" alt="logo" width="400"></p>
